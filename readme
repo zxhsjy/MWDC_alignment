@@ -1,0 +1,11 @@
+double offset_dx[3]  = { 0, 0, 0 };   // 示例随机值
+double offset_dy[3]  = { 0, 0, 0 };
+double offset_dz[3]  = { 0, 0, 0 };
+double offset_alpha[3] = { 0*pi/180,  0*pi/180,  10*pi/180 }; 
+double offset_beta[3]  = { 0*pi/180,  0*pi/180,  20*pi/180 };
+double offset_gamma[3] = { 0*pi/180,  0*pi/180,  10*pi/180 };
+
+//数据格式说明
+//每行包含 108 个浮点数，分别对应 18 层 MWDC 的位置和方向信息，每层 6 个数：posX posY posZ dirX dirY dirZ
+//层号从 6 到 23，按顺序排列。所有数值以空格分隔，无额外标题行。例如：
+//posX_6 posY_6 posZ_6 dirX_6 dirY_6 dirZ_6 posX_7 posY_7 posZ_7 dirX_7 dirY_7 dirZ_7 ... posX_23 posY_23 posZ_23 dirX_23 dirY_23 dirZ_23
